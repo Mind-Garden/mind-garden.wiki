@@ -1,5 +1,3 @@
-# Meeting Minutes
-
 <details>
 <summary><h3>January 14, 2025 (12:45pm → 2:00pm)</h3></summary>
 
