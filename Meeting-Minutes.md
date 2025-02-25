@@ -82,3 +82,121 @@
 - Manisha will update the UI drafts to match the colour of the working logo
 - Everyone will take some time to draft what they will talk about for their presentation parts and record how long they are able to talk for
 </details>
+<details>
+<summary><h3>February 1, 2025 (3:00pm → 3:45pm)</h3></summary>
+
+- go over sprint 2 rubric
+    - ci/cd pipeline must be set up
+    - 3 features to finish
+    - regression tests - 10/core feature
+        - use jest framework for testing
+- database initialization
+- finish accounts before allocating the rest of the tasks
+    - couple people on accounts feature
+    - rest set up ci/cd, graphs, github actions, etc.
+- assign tasks
+    - diagram for all core features
+        - daily data intake → colm
+        - accounts → aiden
+        - journalling → caroline
+        - daily voice task → hassan
+        - visualization → jimin
+        - achievements/badges → manisha
+    - create tables in supabase → colm
+        - all tables related to first 3 core features
+        - see how to setup RLS on these tables too
+    - finish up log in/sign up feature → hassan
+    - documentation to run app → hassan
+    - github actions / rule settings → colm
+        - before hassan gets to accounts
+    - ci pipeline → aiden
+        - documentation for it on notion
+    - skeleton for login/accounts page and home page → manisha
+    - skeleton for rest of the features → caroline
+    - make local llm → jimin
+        - ask prof to host it on aviary
+- next meeting on saturday maybe?
+- hassan and jimin will meet on tues
+</details>
+<details>
+<summary><h3>February 8, 2025 (1:00pm → 2:10pm)</h3></summary>
+
+1. **Supabase Integration (Presented by Hassan)**
+    - Explanation of Supabase integration.
+    - Overview of how the UI interacts with Supabase functions.
+    - Discussion on how the backend interacts with Supabase PostgreSQL.
+2. **CI Integration with GitHub Actions** (Presented by Aiden)
+    - Explanation of CI integration with GitHub Actions.
+    - Detailed breakdown of each part of the CI and its respective functions.
+    - Understanding automated builds and testing mechanisms.
+    - Guidelines on where to place tests and how to link them to CI for auto-running on push/PR.
+3. **Sequence Diagrams Progression**
+    - All have been completed
+4. **User Stories Distribution**
+    - Assigned user stories to begin coding.
+5. **Issue Tracking System** (Feature & Bug Tracking)
+    - Introduction of the 0.5 milestone.
+    - Discussion on using an issue-tracking system with appropriate tags.
+6. **Test Plan Discussion**
+    - Establishing a test strategy:
+        - Who is responsible for writing specific tests?
+        - How should tests be structured?
+        - Integration of tests within the CI pipeline.
+</details>
+<details>
+<summary><h3>February 15, 2025 (3:30pm → 4:30pm)</h3></summary>
+
+- check in with everyone’s progress
+    - daily data intake
+        - progress on current intake form
+        - sleep tracker → manisha
+        - reminders → manisha
+        - once sleep tracker and intake form is finished goals can be rediscussed
+    - journal progress
+        - journal entry prompt user story → caroline
+            - prompts will get pulled from a pool of questions everyday
+- make sure to add proper tags on each of the issues
+    - features and bugs need labels
+    - include tags for prs
+- testing
+- coding standards
+    - linting isn’t working right now
+- auto building, testing, coding review for sprint 2
+- docker is for sprint 3
+- aim to finish sprint 2 by monday feb 24
+</details>
+<details>
+<summary><h3>February 23, 2025 (4:00pm → 4:40pm)</h3></summary>
+
+Next steps to complete:
+
+- Finish up test plan - caroline
+- Start thinking about which things to add to technical presentation
+    - AI LLM - jimin, hassan - prompt engineering for making the tasks
+    - Memoization and Caching - Colm
+    - Maybe how supabase works:
+        - with RLS on tables, functions and triggers - caroline
+        - authentication - Hassan
+    - Forgot password - manisha
+    - Jimin will create google slides and start on it
+    - Discord webhooks for GitHub - Aiden
+    - CI - Aiden
+        - test.yml
+        - codeql.yml
+        - SonarCloud
+- Finish up Reminders user story and tests - Aiden
+- Moving goals user story to Data Visualization
+- functions that still need testing:
+    - journal functions: *journal.spec.ts*
+        - saveJournalEntry - Ji Min
+        - selectJournalEntries - Ji Min
+        - updateJournalEntry - Ji Min
+        - deleteJournalEntry - Caroline
+        - getRandomPrompt - Caroline
+    - generic functions:
+        - updateData
+        - insertSleepEntry
+- Add final meeting minutes, and sequence diagrams - Colm
+
+Plan meeting for Saturday for preparing for our technical presentation.
+</details>
