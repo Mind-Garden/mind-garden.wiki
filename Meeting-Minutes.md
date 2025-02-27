@@ -166,7 +166,7 @@
 - aim to finish sprint 2 by monday feb 24
 </details>
 <details>
-<summary><h3>February 23, 2025 (4:00pm → 4:40pm)</h3></summary>
+<summary><h3>February 22, 2025 (4:00pm → 4:40pm)</h3></summary>
 
 Next steps to complete:
 
