@@ -5,13 +5,13 @@
 <details>
 <summary><h2>Accounts</h2></summary>
 
-![image](https://github.com/user-attachments/assets/ee6d6823-808f-4cb6-ad7a-450687b14b65)
+![Account Sequence](https://github.com/user-attachments/assets/5b59fa83-f300-4b8b-ab91-a09b1714b0d3)
 
 </details>
 <details>
 <summary><h2>Daily Data Intake (Habit Tracker)</h2></summary>
 
-![image](https://github.com/user-attachments/assets/a77e77fe-b80f-471d-b7cb-18e0c50523d7)
+![Data Intake Form Sequence Diagram](https://github.com/user-attachments/assets/600c7019-ffcd-4e17-bafb-f9e7a9be4e10)
 
 </details>
 <details>
@@ -35,6 +35,7 @@
 <details>
 <summary><h2>Achievements/Badges</h2></summary>
 
-![image](https://github.com/user-attachments/assets/c480c942-9360-4d07-b82b-d4cac15aa04c)
+![AchievementsAndBadges](https://github.com/user-attachments/assets/0bdd4391-8d54-43fd-a7b6-047c71f01387)
+
 
 </details>
