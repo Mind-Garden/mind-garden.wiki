@@ -200,3 +200,86 @@ Next steps to complete:
 
 Plan meeting for Saturday for preparing for our technical presentation.
 </details>
+<details>
+<summary><h3>March 1, 2025 (3:00pm → 4:00pm)</h3></summary>
+
+- went through our work on the slides
+- everyone should be going back and timing themselves to see how much content they can discuss and for how long to time everything
+- format slides for monday
+- talking about challenges and lessons learned
+- going over sprint 3
+    - split db functions - colm
+    - add remaining user stories for notifications feature
+    - implement remaining features
+        - voice made daily tasks
+        - data visualization
+        - notifications (in place of achievements)
+    - add prettier as a pre-commit hook
+    - fixing page loading to be more clear
+- Delegate 2 people to each feature
+    - Data visualization - jimin, manisha, caroline
+    - voice made tasks - hassan, colm
+    - notifications - aiden, colm
+        - reminders about daily data
+        - reminders about journal
+        - reminders about goals
+    - Integration tests - aiden, hassan
+    - Setup docker - aiden
+</details>
+<details>
+<summary><h3>March 7, 2025 (3:30pm → 4:04pm)</h3></summary>
+
+- Aiden setup docker stuff for the app → asked prof that we dont need to containerize the database, we can just connect to the cloud
+    - Will put up pr for that soon
+- Add running the app commands should be be better in readme
+- Hassan look into integration testing
+- Aiden will try to finish CD by Sunday, and then meet with Colm to discuss next steps with reminders feature
+- Ji Min will work with Caroline and Manisha to complete feature
+- Manisha will contact Colm to go over data intake logic so that it can be modified
+</details>
+<details>
+<summary><h3>March 15, 2025 (3:00pm → 3:50pm)</h3></summary>
+
+- Jimin is making UI changes to everything
+- Need to go over deadlines to get everything done in time for sprint 3 deadline
+- Need to look over Aiden’s reminders PR
+- Aiden’s reminders PR contains a fix for prettier auto formatting bug
+- Aiden will add email credential secrets to docker
+- 3 features still need integration tests
+    - Data visualization
+        - Caroline and Manisha
+    - Daily data intake
+        - Caroline and Manisha
+    - Journal
+        - Hassan and Colm if Hassan needs help
+- Link branches to issues to close the completed issues
+    - Closed reminders issues
+    - Closed outdated goals issue
+- Colm has cleaned up git PRs without labels
+- Colm will make clean up branch:
+    - utility functions and files with unused code
+    - remove redundant files
+    - move magicui components to its own folder
+    - move unit tests into their own folder
+    - update test command to use test:seq
+    - remove unnecessary console.log statements
+    - put components into folders
+    - update README
+        - remove env stuff
+        - update test instructions
+- Aiden will complete sequence diagram for reminders
+- AI LLM needs to work within the container
+    - Aiden will look into it
+- Manisha will look into reset password email being sent to invalid emails
+- Need to look into redirecting logged in users to home page from login page (sprint 4)
+- Need to look into making page loading faster (sprint 4)
+- Acceptance tests need to be completed:
+    - Reminders - Aiden
+    - Tasks - Hassan
+    - Daily Data Intake - Colm
+    - Data Visualization - Manisha
+    - Journal - Caroline
+    - Account - Ji Min
+- Update test plan!
+- Colm will add meeting minutes in wiki
+</details>
