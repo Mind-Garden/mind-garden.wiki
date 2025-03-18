@@ -33,9 +33,9 @@
 
 </details>
 <details>
-<summary><h2>Achievements/Badges</h2></summary>
+<summary><h2>Reminders</h2></summary>
 
-![AchievementsAndBadges](https://github.com/user-attachments/assets/0bdd4391-8d54-43fd-a7b6-047c71f01387)
+![Reminders](https://github.com/user-attachments/assets/a0faa9ab-9d45-4b55-ad22-0c42dd3e5d6b)
 
 
 </details>
