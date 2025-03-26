@@ -12,3 +12,15 @@ All source code for the web application should be contained within the `src` dir
 # Testing
 
 This application uses Jest for completing unit and integration tests. Each test file follows a naming pattern of `*.spec.ts`. Where suites are grouped in `describe` blocks with each test residing in an `it` block.
+
+# Formatting an Syntax
+
+* Use single quotes (`'`) unless absolutely necessary (json, classNames, etc.)
+* Always use a semicolon (`;`)
+* Use a tab width of 2
+* All imports and objects should have a space in their brackets (i.e. `{ <object> }`)
+* Wrap lines after column 80
+* Ensure imports are alphabetically ordered
+* Unused imports are not permitted
+* All imports should use typescript aliasing (i.e. instead of `./src/*` use `@/`)
+
