@@ -24,3 +24,9 @@ This application uses Jest for completing unit and integration tests. Each test 
 * Unused imports are not permitted
 * All imports should use typescript aliasing (i.e. instead of `./src/*` use `@/`)
 
+# Naming Conventions
+
+* Variables are named using camel case (i.e. `myVariableName`)
+* Files are named using kebab case (i.e. `my-file-name.ts`)
+* Components are named using Pascal case (i.e. `MyComponentName`)
+
