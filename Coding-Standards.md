@@ -11,7 +11,7 @@ All source code for the web application should be contained within the `src` dir
 
 # Testing
 
-This application uses Jest for completing unit and integration tests. Each test file follows a naming pattern of `*.spec.ts`. Where suites are grouped in `describe` blocks with each test residing in an `it` block.
+This application uses Jest for completing unit and integration tests. Each test file follows a naming pattern of `*.spec.ts`. Where suites are grouped in `describe` blocks with each test residing in an `it` block. For load testing, the application uses `artillery` and `playwright` in tandem as our application uses NextJS server actions which require user interaction.
 
 # Formatting and Syntax
 
