@@ -1,0 +1,10 @@
+# Project Structure
+
+All source code for the web application should be contained within the `src` directory. The `src` directory is broken into the following sub-directories:
+
+* `actions` - Contains server action modules for performing server actions. This includes database procedures commonly used through the application.
+* `app` - Contains code for each routed page in the application, as well as the API endpoints in `app/api`.
+* `components` - Contains the React components used throughout the application. Is broken into sub-directories to better organize components based on what they are used for (feature, page, etc.)
+* `lib` - Contains modules for common code used throughout the application. Utilities for dates, times, fonts, the email service, etc.
+* `supabase` - Contains modules for connecting to, and interacting with the supabase database for the application.
+* `tests` - Contains testing modules and documentation for acceptance, unit, integration, and load testing.
