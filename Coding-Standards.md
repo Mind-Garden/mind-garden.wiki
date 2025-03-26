@@ -8,3 +8,7 @@ All source code for the web application should be contained within the `src` dir
 * `lib` - Contains modules for common code used throughout the application. Utilities for dates, times, fonts, the email service, etc.
 * `supabase` - Contains modules for connecting to, and interacting with the supabase database for the application.
 * `tests` - Contains testing modules and documentation for acceptance, unit, integration, and load testing.
+
+# Testing
+
+This application uses Jest for completing unit and integration tests. Each test file follows a naming pattern of `*.spec.ts`. Where suites are grouped in `describe` blocks with each test residing in an `it` block.
