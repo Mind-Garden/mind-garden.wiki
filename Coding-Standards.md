@@ -13,7 +13,7 @@ All source code for the web application should be contained within the `src` dir
 
 This application uses Jest for completing unit and integration tests. Each test file follows a naming pattern of `*.spec.ts`. Where suites are grouped in `describe` blocks with each test residing in an `it` block.
 
-# Formatting an Syntax
+# Formatting and Syntax
 
 * Use single quotes (`'`) unless absolutely necessary (json, classNames, etc.)
 * Always use a semicolon (`;`)
