@@ -283,3 +283,52 @@ Plan meeting for Saturday for preparing for our technical presentation.
 - Update test plan!
 - Colm will add meeting minutes in wiki
 </details>
+<details>
+<summary><h3>March 22, 2025 (2:05pm → 2:45pm)</h3></summary>
+
+- things to do for sprint 4
+    - project release doc
+        - hassan will make google doc
+    - need to mention coding style and standards on github
+        - colm will add to wiki
+    - similar files need to be organized
+        - shadcn folder, our ui components folder
+    - load testing
+        - on tuesday we will figure it out
+        - using jmeter maybe, but can look for others
+    - reset email fixed, some unit test need to be rewritten - manisha
+    - use server
+    - remove css classes with dark mode since we are not using it
+        - clean up branch?
+            - parameters need to be added to some function descriptions
+    - log in page features (when you scroll)
+        - change to reflect our actual features - jimin
+    - black font might be too harsh, switch to the one hassan mentioned maybe?
+    - clean up attributes to only have categories that are being used - manisha
+    - port maps automatically when running docker - aiden
+    - audio wave animation when recording voice for task manager
+        - hassan will look into it
+    - modify toast to match our theme - colm
+    - choose colours from gradient for the rest
+        - emerald
+        - teal
+        - sky
+        - violet
+    - colours for pages
+        - daily data - gradient borders (match account page)
+        - journal - emerald
+        - sleep - teal
+        - task manager - sky
+        - reminders -  violet
+    - don’t need only one container, there can be multiple
+    - video - jimin
+    - loading testing on ai
+        - ask if the existing scripts are enough
+    - clean up format for docker - aiden
+        - sentences arent capitalized etc
+    - refactor components
+        - caroline will look into refactoring add habit
+        - duplication on all pages for auth
+        - profile page
+        - make loading into it’s own components as its used a lot
+</details>
